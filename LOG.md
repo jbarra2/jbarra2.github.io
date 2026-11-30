@@ -227,3 +227,19 @@ repository says.
 - The sentence on the git hooks was cut to keep the reflection short. The
   summary is unchanged, since the server work is still ahead.
 - The claims were checked against Nightshift's docs.
+
+## 11. Artifact 5 card, third week
+
+**Asked:**
+
+Update the Nightshift card for the project's third week, and say on it which
+items in the plan's priority order are running on the ThinkPad.
+
+**What came back / what changed:**
+
+- The reflection now says that nothing in the priority order runs on the
+  ThinkPad yet: the week went to hardening Nightshift's git hooks, and the
+  server's setup scripts and its reinstall come next.
+- That sentence replaces the one on the stolen-laptop runbook, to keep the
+  reflection at four sentences. The summary is unchanged.
+- The claims were checked against Nightshift's docs.
