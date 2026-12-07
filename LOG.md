@@ -243,3 +243,20 @@ items in the plan's priority order are running on the ThinkPad.
 - That sentence replaces the one on the stolen-laptop runbook, to keep the
   reflection at four sentences. The summary is unchanged.
 - The claims were checked against Nightshift's docs.
+
+## 12. Artifact 5 card, fourth week
+
+**Asked:**
+
+Update the Nightshift card for the project's fourth week. No Nightshift work
+happened that week, so the card says so and gives the plan for the last week.
+
+**What came back / what changed:**
+
+- The reflection still says nothing in the priority order runs on the ThinkPad
+  yet. It now says the week was lost to things outside the course, and that
+  the server's reinstall and its setup scripts move to the start of the final
+  week.
+- The other three sentences and the summary are unchanged, so the reflection
+  stays at four sentences.
+- The claims were checked against Nightshift's log and plan.
