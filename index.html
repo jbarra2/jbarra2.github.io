@@ -143,18 +143,18 @@
             </p>
           </article>
 
-          <article class="card" id="artifact-5" data-status="in-progress">
-            <p class="card-label">Artifact 5 · In progress</p>
+          <article class="card" id="artifact-5" data-status="done">
+            <p class="card-label">Artifact 5</p>
             <h3 class="card-title">Nightshift</h3>
             <p class="card-summary">
-              A home lab on a spare ThinkPad, with an AI on-call engineer. When
-              it is done, the laptop will host my own projects on the public
-              web without an open port on my router, deploy each one when I
-              push to GitHub, and watch everything around the clock. When an
-              alert fires, an AI agent will look into it with read-only tools
-              and post the likely cause and a proposed fix to Discord. Each
-              morning a handoff will sum up the night, and after a power cut
-              or a reboot, the server will come back on its own.
+              A self-hosted home lab on a spare ThinkPad, with an AI on-call
+              engineer. Once it is built, the laptop will host my own projects
+              on the public web without an open port on my router, deploy each
+              one when I push to GitHub, and watch everything around the clock.
+              When an alert fires, an AI agent will look into it with read-only
+              tools and post the likely cause and a proposed fix to Discord.
+              Each morning a handoff will sum up the night, and after a power
+              cut or a reboot, the server will come back on its own.
             </p>
             <a
               class="card-link"
@@ -163,16 +163,16 @@
             >
             <h4 class="card-reflection-heading">Reflection</h4>
             <p class="card-reflection">
-              The plan is a priority order: what ships first, what moves past
-              the deadline if I fall behind, and what never moves. Three rounds
-              of review reshaped it before I built anything, and one led me to
-              drop full-disk encryption, because unlocking it at boot would
-              need either a typed passphrase or too much upkeep. Nothing in
-              that order runs on the ThinkPad yet: I lost this week to things
-              outside the course, so the server's reinstall and its setup
-              scripts move to the start of the final week. I learned that one
-              requirement, coming back on its own with nobody at the keyboard,
-              shaped more of the design than any feature did.
+              I started with the groundwork: the plan and design docs, reviewed
+              three times, and decision records, including why I dropped
+              full-disk encryption. I also wrote runbooks for a stolen laptop
+              and a compromised workstation, built git hooks with 256 tests and
+              four rounds of review, and reinstalled the server with a hardened
+              baseline. The services come next, and the first of them will be
+              ready for the demo video due Dec 16. The project keeps going after
+              the course, as a Moonshot is meant to. Looking back, I
+              front-loaded planning and safety and underestimated how long the
+              build would take.
             </p>
           </article>
         </div>

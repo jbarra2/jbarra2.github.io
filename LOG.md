@@ -260,3 +260,25 @@ happened that week, so the card says so and gives the plan for the last week.
 - The other three sentences and the summary are unchanged, so the reflection
   stays at four sentences.
 - The claims were checked against Nightshift's log and plan.
+
+## 13. Artifact 5 card, finished
+
+**Asked:**
+
+Finish the Nightshift card for the final submission, from Nightshift's README,
+log and plan. It should say what is built, claim nothing runs that doesn't,
+point to the services coming next for the demo video, and leave the video link
+for later.
+
+**What came back / what changed:**
+
+- Marked the Artifact 5 card done, so it drops "In progress" from its label and
+  gets the done card's warm border. The course part is finished, and the
+  project continues.
+- The title stays "Nightshift", like the other cards. The summary now opens "A
+  self-hosted home lab", and says what the laptop will do once it is built.
+- The reflection is rewritten for the whole project: what I built (the plan and
+  design docs, the decision records, the runbooks, the tested git hooks and the
+  reinstalled server), the services coming next, with the first of them ready
+  for the demo video, and what I learned.
+- The claims were checked against Nightshift's README, log and plan.
