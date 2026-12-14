@@ -21,8 +21,8 @@
           actually click on.
         </p>
         <p>
-          This site collects the five artifacts I'll build this quarter, one
-          card for each.
+          This site collects my five artifacts for this quarter and two
+          extras, one card for each.
         </p>
       </section>
 
@@ -38,6 +38,8 @@
           3. Write your reflection (a few sentences on how it went and
              what you learned).
           Every card has the same structure, so copy and paste if needed.
+          Extra artifacts go in their own section below, with the label
+          "Extra Artifact N".
         -->
 
         <div class="card-grid">
@@ -173,6 +175,76 @@
               the course, as a Moonshot is meant to. Looking back, I
               front-loaded planning and safety and underestimated how long the
               build would take.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="extra-artifacts" class="artifacts">
+        <h2>Extra artifacts</h2>
+
+        <div class="card-grid">
+          <article class="card" id="extra-artifact-1" data-status="done">
+            <p class="card-label">Extra Artifact 1</p>
+            <h3 class="card-title">Datestamp</h3>
+            <p class="card-summary">
+              A command-line tool for Windows and Linux that files photos and
+              videos into a library by the date each one was taken. It reads
+              the date from inside the file, or from its name, and skips
+              duplicates. Every copy is checked against the original, and the
+              originals are never changed. Nothing is copied until you ask: by
+              default it prints the plan, which you can also save as a CSV to
+              review in a spreadsheet.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/jbarra2/datestamp"
+              >Source on GitHub</a
+            >
+            <h4 class="card-reflection-heading">Reflection</h4>
+            <p class="card-reflection">
+              I set up the safeguards before any code: git hooks that scan each
+              commit for secrets, and Claude Code's permissions. With no cable
+              for a real phone export, I built against a simulated one, then
+              dry-ran it on 100 photos and videos sent from my phone, and the
+              dates I checked matched my phone's gallery. Reading dates with up
+              to four ExifTool processes at once cut a simulated 2,000-photo dry
+              run from 67 seconds to 12. I learned that a failing test isn't
+              always the app's fault: CI's first Windows run tripped on the
+              runner's short temp folder name, and the app was right and the
+              test was wrong.
+            </p>
+          </article>
+
+          <article class="card" id="extra-artifact-2" data-status="done">
+            <p class="card-label">Extra Artifact 2</p>
+            <h3 class="card-title">Pretrip</h3>
+            <p class="card-summary">
+              A page to check before a drive. Pick where you're starting and
+              where you're going from your saved places, with an arrive-by time
+              if you have one. It shows when to leave, the weather and any
+              alerts at both ends, what to wear or bring, and the crashes,
+              closures and roadwork along the route. It runs on your own
+              computer, keeps its API keys out of the page, and never tracks
+              your location.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/jbarra2/pretrip"
+              >Source on GitHub</a
+            >
+            <h4 class="card-reflection-heading">Reflection</h4>
+            <p class="card-reflection">
+              Before building anything, I had a small script check that both
+              APIs answered the way the plan needed. Real data still changed a
+              rule: the plan counted incidents within 500 m of the route, but on
+              a 35-mile trip only about 2 of the 42 that close were on it, so an
+              incident now counts only when it runs along the route. I dropped
+              checking ahead while driving, since it would need to know where I
+              am. The tests run offline in a far-away time zone, so a time
+              worked out in the wrong zone fails a test, and no test can reach a
+              live API. I learned that a plan's numbers are guesses until real
+              data checks them.
             </p>
           </article>
         </div>

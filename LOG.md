@@ -282,3 +282,20 @@ for later.
   reinstalled server), the services coming next, with the first of them ready
   for the demo video, and what I learned.
 - The claims were checked against Nightshift's README, log and plan.
+
+## 14. Extra artifact cards
+
+**Asked:**
+
+Add cards for my two extra artifacts, datestamp and pretrip, from what their
+repositories say, in a section of their own below the five.
+
+**What came back / what changed:**
+
+- A new "Extra artifacts" section below the five, with the same card layout.
+  Extra Artifact 1 is Datestamp and Extra Artifact 2 is Pretrip. Both are
+  marked done, and each links to its repository on GitHub.
+- Each reflection leads with what I did first, and ends on what I learned.
+- The About text now mentions the two extras, and the editing note above the
+  cards says where extra cards go.
+- The claims were checked against each project's README and log.
