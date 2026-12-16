@@ -299,3 +299,22 @@ repositories say, in a section of their own below the five.
 - The About text now mentions the two extras, and the editing note above the
   cards says where extra cards go.
 - The claims were checked against each project's README and log.
+
+## 15. Nightshift demo video
+
+**Asked:**
+
+Add the Nightshift demo video to the Artifact 5 card, and bring the reflection
+up to date with what runs now. I read the new text before the page changed.
+
+**What came back / what changed:**
+
+- The card now has two links, the 98-second demo and the source on GitHub. The
+  demo link plays the video in the browser.
+- The reflection now says that the first services run on the server, that a
+  real alert reached Discord, and that the AI on-call agent still runs on my
+  PC, on made-up alerts. It no longer says the services come next.
+- A small wrapper holds the two links, so the cards in a row stay lined up and
+  each link stays easy to tap on a phone. The editing note above the cards
+  says how to use it.
+- The claims were checked against Nightshift's log.

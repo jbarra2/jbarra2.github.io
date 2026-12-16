@@ -133,6 +133,28 @@ main,
   }
 }
 
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.9rem 1.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.card-links .card-link {
+  margin-bottom: 0;
+}
+
+@supports (height: 1lh) {
+  .card-links {
+    row-gap: calc(2.75rem - 1lh);
+  }
+
+  .card-links .card-link {
+    margin-bottom: calc(-1 * var(--tap-pad));
+  }
+}
+
 .card-reflection-heading {
   margin: 0 0 0.2rem;
   color: var(--muted);
@@ -170,7 +192,7 @@ main,
     }
 
     .card-link {
-      justify-self: start;
+      place-self: start;
     }
   }
 }

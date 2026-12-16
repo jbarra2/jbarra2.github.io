@@ -38,6 +38,8 @@
           3. Write your reflection (a few sentences on how it went and
              what you learned).
           Every card has the same structure, so copy and paste if needed.
+          For a second link, put both links in one <div class="card-links">,
+          as Artifact 5 does, so the cards in a row stay lined up.
           Extra artifacts go in their own section below, with the label
           "Extra Artifact N".
         -->
@@ -158,11 +160,18 @@
               Each morning a handoff will sum up the night, and after a power
               cut or a reboot, the server will come back on its own.
             </p>
-            <a
-              class="card-link"
-              href="https://github.com/jbarra2/nightshift"
-              >Source on GitHub</a
-            >
+            <div class="card-links">
+              <a
+                class="card-link"
+                href="https://github.com/jbarra2/nightshift"
+                >Source on GitHub</a
+              >
+              <a
+                class="card-link"
+                href="https://github.com/user-attachments/assets/ae0ac3ad-cb7a-4137-9a1f-41a3039e8d7d"
+                >Watch the demo (98 seconds)</a
+              >
+            </div>
             <h4 class="card-reflection-heading">Reflection</h4>
             <p class="card-reflection">
               I started with the groundwork: the plan and design docs, reviewed
@@ -170,11 +179,13 @@
               full-disk encryption. I also wrote runbooks for a stolen laptop
               and a compromised workstation, built git hooks with 256 tests and
               four rounds of review, and reinstalled the server with a hardened
-              baseline. The services come next, and the first of them will be
-              ready for the demo video due Dec 16. The project keeps going after
-              the course, as a Moonshot is meant to. Looking back, I
-              front-loaded planning and safety and underestimated how long the
-              build would take.
+              baseline. The first services run on it now: Prometheus,
+              Alertmanager and Grafana watch the server, and when I unplugged
+              its charger, an alert reached my Discord in about a minute. The AI
+              on-call agent runs on my PC for now, where it got all 12 test runs
+              right, three on each of four made-up alerts, and connecting it to
+              the server comes next. Looking back, I front-loaded planning and
+              safety and underestimated how long the build would take.
             </p>
           </article>
         </div>
